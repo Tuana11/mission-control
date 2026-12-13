@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Classified Documents",
+    "description": "Retrieve the files from the warehouse at the port and deliver them to the central office.",
+    "priority": "high",
+    "assignee": "Agent 007",
+    "status": "pending",
+    "createdAt": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Suspicious Vehicle",
+    "description": "Monitor the movements of the gray vehicle at the northern intersection for three days and report back.",
+    "priority": "low",
+    "assignee": "Agent 005",
+    "status": "in-progress",
+    "createdAt": "2026-08-27T10:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Coded Message",
+    "description": "Decode the intercepted radio transmission and forward it to the analysis unit.",
+    "priority": "high",
+    "assignee": "Agent 003",
+    "status": "completed",
+    "createdAt": "2026-10-15T10:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Infiltrate syndicate gala",
+    "description": "Attend the charity auction under alias and photograph the guest list in the VIP lounge.",
+    "priority": "high",
+    "assignee": "Agent 003",
+    "status": "pending",
+    "createdAt": "2026-12-04T18:10:26.673Z"
+  },
+  {
+    "id": 5,
+    "title": "Sweep comms channel for leaks",
+    "description": "Analyze last 48 hours of intercepted radio chatter for compromised codenames.",
+    "priority": "low",
+    "assignee": "Agent 001",
+    "status": "completed",
+    "createdAt": "2026-12-04T18:10:44.688Z"
+  },
+  {
+    "id": 6,
+    "title": "Intercept encrypted courier drop",
+    "description": "Retrieve the dead-drop package hidden beneath the third bench in Central Park before 22:00.",
+    "priority": "high",
+    "assignee": "Agent 002",
+    "status": "pending",
+    "createdAt": "2026-12-04T18:10:53.640Z"
+  }
+]
